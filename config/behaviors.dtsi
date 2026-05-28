@@ -1,0 +1,85 @@
+/ {
+  behaviors {
+
+    // Home Row Mods (Miryoku++)
+    hrm_ctrl: hrm_ctrl {
+      compatible = "zmk,behavior-hold-tap";
+      label = "HRM_CTRL";
+      #binding-cells = <2>;
+      tapping-term-ms = <180>;
+      quick-tap-ms = <120>;
+      flavor = "hold-preferred";
+      bindings = <&kp LCTRL>, <&kp A>;
+    };
+
+    hrm_alt: hrm_alt {
+      compatible = "zmk,behavior-hold-tap";
+      label = "HRM_ALT";
+      #binding-cells = <2>;
+      tapping-term-ms = <180>;
+      quick-tap-ms = <120>;
+      flavor = "hold-preferred";
+      bindings = <&kp LALT>, <&kp S>;
+    };
+
+    hrm_gui: hrm_gui {
+      compatible = "zmk,behavior-hold-tap";
+      label = "HRM_GUI";
+      #binding-cells = <2>;
+      tapping-term-ms = <180>;
+      quick-tap-ms = <120>;
+      flavor = "hold-preferred";
+      bindings = <&kp LGUI>, <&kp D>;
+    };
+
+    hrm_shift: hrm_shift {
+      compatible = "zmk,behavior-hold-tap";
+      label = "HRM_SHIFT";
+      #binding-cells = <2>;
+      tapping-term-ms = <180>;
+      quick-tap-ms = <120>;
+      flavor = "hold-preferred";
+      bindings = <&kp LSHIFT>, <&kp F>;
+    };
+
+    hrm_shift_r: hrm_shift_r {
+      compatible = "zmk,behavior-hold-tap";
+      label = "HRM_SHIFT_R";
+      #binding-cells = <2>;
+      tapping-term-ms = <180>;
+      quick-tap-ms = <120>;
+      flavor = "hold-preferred";
+      bindings = <&kp LSHIFT>, <&kp J>;
+    };
+
+    hrm_gui_r: hrm_gui_r {
+      compatible = "zmk,behavior-hold-tap";
+      label = "HRM_GUI_R";
+      #binding-cells = <2>;
+      tapping-term-ms = <180>;
+      quick-tap-ms = <120>;
+      flavor = "hold-preferred";
+      bindings = <&kp LGUI>, <&kp K>;
+    };
+
+    hrm_alt_r: hrm_alt_r {
+      compatible = "zmk,behavior-hold-tap";
+      label = "HRM_ALT_R";
+      #binding-cells = <2>;
+      tapping-term-ms = <180>;
+      quick-tap-ms = <120>;
+      flavor = "hold-preferred";
+      bindings = <&kp LALT>, <&kp L>;
+    };
+
+    hrm_ctrl_r: hrm_ctrl_r {
+      compatible = "zmk,behavior-hold-tap";
+      label = "HRM_CTRL_R";
+      #binding-cells = <2>;
+      tapping-term-ms = <180>;
+      quick-tap-ms = <120>;
+      flavor = "hold-preferred";
+      bindings = <&kp LCTRL>, <&kp SEMI>;
+    };
+  };
+};

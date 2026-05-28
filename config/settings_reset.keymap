@@ -1,0 +1,15 @@
+/ {
+  keymap {
+    compatible = "zmk,keymap";
+
+    settings_reset_layer {
+      bindings = <
+        &reset &reset &reset &reset &reset    &reset &reset &reset &reset &reset
+        &reset &reset &reset &reset &reset    &reset &reset &reset &reset &reset
+        &reset &reset &reset &reset &reset    &reset &reset &reset &reset &reset
+
+        &reset &reset &reset                  &reset &reset &reset
+      >;
+    };
+  };
+};

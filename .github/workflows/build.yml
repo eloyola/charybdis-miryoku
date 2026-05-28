@@ -1,0 +1,35 @@
+name: Build ZMK
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout config
+        uses: actions/checkout@v4
+
+      - name: Init west
+        run: |
+          pip install west
+          west init -l .
+          west update
+
+      - name: Build left
+        run: |
+          west build -s zmk/app -b nice_nano_v2 -- -DSHIELD=charybdis_left -DZMK_CONFIG=${GITHUB_WORKSPACE}/config
+
+      - name: Build right
+        run: |
+          west build -s zmk/app -b nice_nano_v2 -- -DSHIELD=charybdis_right -DZMK_CONFIG=${GITHUB_WORKSPACE}/config -d build-right
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: firmware
+          path: |
+            build/zephyr/zmk.uf2
+            build-right/zephyr/zmk.uf2
